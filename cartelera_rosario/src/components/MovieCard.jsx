@@ -7,3 +7,4 @@ export default function MovieCard() {
     </div>
   );
 }
+//botones, ver detalles

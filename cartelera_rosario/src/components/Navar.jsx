@@ -1,0 +1,1 @@
+//permitir navegar entre cartelera y new movie

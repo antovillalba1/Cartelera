@@ -7,3 +7,4 @@ export default function MovieDetails() {
     </div>
   );
 }
+//hijo de app, recibe todo el objeto de una movie
