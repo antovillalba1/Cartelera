@@ -3,11 +3,12 @@ import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router";
 import { initialMovies } from "./data/movies";
 import Cartelera from "./pages/Cartelera";
-import MovieDetails from "./pages/MovieDetails";
+import MovieDetail from "./pages/MovieDetail";
 
 function App() {
   const [movies, setMovies] = useState(initialMovies);
   const [selectedMovie, setSelectedMovie] = useState(null);
+
   const deleteMovie = (id) => setMovies(movies.filter((m) => m.id !== id));
 
   return (
@@ -25,7 +26,7 @@ function App() {
         />
         <Route
           path="/details"
-          element={<MovieDetails movie={selectedMovie} />}
+          element={<MovieDetail movie={selectedMovie} />}
         />
       </Routes>
     </BrowserRouter>

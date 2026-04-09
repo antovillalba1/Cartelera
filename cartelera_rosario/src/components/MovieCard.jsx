@@ -1,10 +1,8 @@
-import React from 'react';
+// mostrar solo algunos detalles de la película
+// añadir los botones "Ver detalles" y "Eliminar"
 
-export default function MovieCard() {
-  return (
-    <div>
-      
-    </div>
-  );
-}
-//botones, ver detalles
+const MovieCard = () => {
+  return <div></div>;
+};
+
+export default MovieCard;

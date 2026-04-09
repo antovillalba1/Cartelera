@@ -1,6 +1,7 @@
+import React from "react";
 import MovieCard from "../components/MovieCard";
 import { useNavigate } from "react-router";
-import MovieDetails from "./MovieDetails";
+import { useState } from "react";
 
 const Cartelera = ({ movies, onDelete, onSelect }) => {
   const [movieToDelete, setMovieToDelete] = useState(null);
@@ -12,27 +13,27 @@ const Cartelera = ({ movies, onDelete, onSelect }) => {
   };
 
   const handleViewDetails = (movie) => {
-    onselect(movie);
-    navigate('/details');
-  }
+    onSelect(movie);
+    navigate("/details");
+  };
+
   return (
     <div className="cartelera-container">
-      <h2>Peliculas en Rosario</h2>
-
+      <h2>Películas en Rosario</h2>
       <div className="movies-grid">
         {movies.map((movie) => (
           <MovieCard
             key={movie.id}
             movie={movie}
             onOpenModal={() => setMovieToDelete(movie.id)}
-            onViewDetail={() => handleViewDetails(movie)}
+            onViewDetails={() => handleViewDetails(movie)}
           />
         ))}
 
         {movieToDelete && (
           <div className="modal-overlay">
             <div className="modal-content">
-              <h3>¿Estas seguro de eliminar la pelicula?</h3>
+              <h3>¿Estás seguro de eliminar la película?</h3>
               <div className="modal-actions">
                 <button className="btn-confirm" onClick={confirmDelete}>
                   SI

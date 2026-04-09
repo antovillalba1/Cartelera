@@ -1,10 +1,8 @@
-import React from 'react';
+// incluir un botón al final que diga "Volver a la cartelera" y navegue a esa vista
+// utilizar el hook useNavigate
 
-export default function MovieDetails() {
-  return (
-    <div>
-      
-    </div>
-  );
-}
-//hijo de app, recibe todo el objeto de una movie
+const MovieDetail = () => {
+  return <div></div>;
+};
+
+export default MovieDetail;

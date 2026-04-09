@@ -1,11 +1,7 @@
-//titulo
-
 import React from "react";
 
 const NewMovie = () => {
-    reutrn (
-    <div> </div>
-    )
-}
+  return <div></div>;
+};
 
 export default NewMovie;
